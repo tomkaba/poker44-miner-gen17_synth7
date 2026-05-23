@@ -1,0 +1,70 @@
+{
+  "model_name": "gen17-math-1-pf",
+  "version": 1,
+  "created_at_utc": "2026-05-23T13:25:44.264563+00:00",
+  "source_dataset": "/home/tk/training_gen17/artifacts/strategy_fit_preflop_full/chunk_rows.jsonl",
+  "description": "Preflop irrationality penalty model for gen17 based on impossible-rate and feasible-rate chunk statistics.",
+  "soft_impossible_rate": 0.34146341463414637,
+  "hard_impossible_rate": 0.35555555555555557,
+  "veto_impossible_rate": 0.35555555555555557,
+  "soft_feasible_rate": 0.6574363992172211,
+  "hard_feasible_rate": 0.42225352112676057,
+  "impossible_weight": 0.85,
+  "feasible_weight": 0.15,
+  "recommended_penalty_weight": 1.0,
+  "recommended_penalty_threshold": 0.5,
+  "recommended_combination": {
+    "mode": "multiply",
+    "formula": "adjusted_score = base_score * (1 - penalty_weight * gen17_math_1_pf_penalty)"
+  },
+  "calibration": {
+    "best_impossible_threshold": {
+      "threshold": 0.35555555555555557,
+      "bot_recall": 0.93125,
+      "human_recall": 0.9985576923076923,
+      "balanced_accuracy": 0.9649038461538462
+    },
+    "soft_impossible_threshold": {
+      "threshold": 0.34146341463414637,
+      "bot_recall": 0.926923076923077,
+      "human_recall": 0.9990384615384615,
+      "balanced_accuracy": 0.9629807692307693
+    },
+    "bot_feasible_distribution": {
+      "count": 2080,
+      "mean": 0.691487404747745,
+      "p10": 0.5881617647058823,
+      "p25": 0.6574363992172211,
+      "median": 0.7121212121212122,
+      "p75": 0.7580645161290323,
+      "p90": 0.7971014492753623
+    },
+    "human_feasible_distribution": {
+      "count": 2080,
+      "mean": 0.26910282650914724,
+      "p10": 0.11532156368221942,
+      "p25": 0.18558201058201057,
+      "median": 0.26666666666666666,
+      "p75": 0.3556497175141243,
+      "p90": 0.42225352112676057
+    },
+    "bot_impossible_distribution": {
+      "count": 2080,
+      "mean": 0.2130412175862904,
+      "p10": 0.11842105263157894,
+      "p25": 0.1509433962264151,
+      "median": 0.1875,
+      "p75": 0.23333333333333334,
+      "p90": 0.2909090909090909
+    },
+    "human_impossible_distribution": {
+      "count": 2080,
+      "mean": 0.7142468974758721,
+      "p10": 0.5606060606060606,
+      "p25": 0.6274509803921569,
+      "median": 0.7165422885572139,
+      "p75": 0.7969316123188406,
+      "p90": 0.875
+    }
+  }
+}

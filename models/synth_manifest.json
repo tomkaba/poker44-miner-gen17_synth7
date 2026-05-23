@@ -1,0 +1,17 @@
+{
+  "artifact_name": "gen17-synth-pre-4-penalty",
+  "artifact_dir": "/home/tk/training_gen17/artifacts/gen17-synth7-pre-4-penalty",
+  "pre_artifact_name": "gen17-preprod-stage1-sharp",
+  "pre_artifact_dir": "/home/tk/training_gen17/artifacts/gen17-preprod-stage1-sharp",
+  "penalty_artifact_name": "gen17-math-1-pf",
+  "penalty_artifact_dir": "/home/tk/training_gen17/artifacts/gen17-math-1-pf",
+  "boost_artifact_name": null,
+  "boost_artifact_dir": null,
+  "penalty_weight": null,
+  "boost_weight": null,
+  "composition": {
+    "penalty_enabled": true,
+    "boost_enabled": false,
+    "pre_enabled": true
+  }
+}
